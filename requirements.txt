@@ -1,0 +1,16 @@
+anthropic>=0.40.0
+# Email — Gmail API
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.120.0
+# Email — attachments
+pymupdf>=1.24.0          # PDF → text
+python-docx>=1.1.0       # .docx → text
+# Web scraping (shared with phd_outreach)
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+# Infra
+python-dotenv>=1.0.0
+rich>=13.7.0
+click>=8.1.0

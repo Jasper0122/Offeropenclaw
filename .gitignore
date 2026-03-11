@@ -1,0 +1,20 @@
+# Credentials — never commit
+.env
+gmail_credentials.json
+gmail_token.json
+
+# Storage — runtime data
+storage/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
